@@ -1,0 +1,8 @@
+database:
+  name: prod.db
+
+files:
+  customer_csv: customers.csv
+
+reports:
+  report_file: summary-prod.txt

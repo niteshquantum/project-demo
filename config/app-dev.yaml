@@ -1,0 +1,8 @@
+database:
+  name: demo.db
+
+files:
+  customer_csv: customers.csv
+
+reports:
+  report_file: summary-dev.txt
